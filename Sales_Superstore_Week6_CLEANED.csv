@@ -1,0 +1,151 @@
+OrderID,OrderDate,Region,Category,SubCategory,Segment,CustomerName,Quantity,Sales,Discount,Profit,OrderDate_Formatted,Sales_Level,RegionManager,Year,Month,MonthName,Sales_Rounded,CustomerName_Length,CustomerName_First3,CustomerName_Last3
+1001,2024-04-12,South,Furniture,Bookcases,Home Office,Anita Rao,5,354.24,0.2,35.42,12-04-2024,Low,Manager D,2024,4,Apr,354.0,9,Ani,Rao
+1002,2024-03-15,Central,Furniture,Bookcases,Corporate,John Smith,2,1457.9,0.1,218.69,15-03-2024,Low,Manager C,2024,3,Mar,1458.0,10,Joh,ith
+1003,2024-02-07,West,Furniture,Chairs,Corporate,Emily Davis,9,617.9,0.2,61.79,07-02-2024,Low,Manager B,2024,2,Feb,618.0,11,Emi,vis
+1004,2024-06-18,South,Technology,Accessories,Corporate,Rajesh Kumar,3,795.8,0.3,39.79,18-06-2024,Low,Manager D,2024,6,Jun,796.0,12,Raj,mar
+1005,2024-03-04,East,Technology,Phones,Home Office,Rajesh Kumar,5,928.47,0.1,139.27,04-03-2024,Low,Manager A,2024,3,Mar,928.0,12,Raj,mar
+1006,2024-05-11,East,Office Supplies,Binders,Corporate,Amit Sharma,5,500.24,0.3,25.01,11-05-2024,Low,Manager A,2024,5,May,500.0,11,Ami,rma
+1007,2024-04-20,South,Technology,Phones,Home Office,Rohan Das,1,554.62,0.3,27.73,20-04-2024,Low,Manager D,2024,4,Apr,555.0,9,Roh,Das
+1008,2024-05-11,West,Office Supplies,Binders,Corporate,Priya Singh,4,410.47,0.2,41.05,11-05-2024,Low,Manager B,2024,5,May,410.0,11,Pri,ngh
+1009,2024-05-25,West,Office Supplies,Binders,Corporate,Neha Verma,8,1162.37,0.3,58.12,25-05-2024,Low,Manager B,2024,5,May,1162.0,10,Neh,rma
+1010,2024-02-09,East,Furniture,Tables,Home Office,John Smith,8,745.67,0.3,37.28,09-02-2024,Low,Manager A,2024,2,Feb,746.0,10,Joh,ith
+1011,2024-05-03,East,Furniture,Chairs,Home Office,John Smith,1,80.49,0.0,16.1,03-05-2024,Low,Manager A,2024,5,May,80.0,10,Joh,ith
+1012,2024-03-28,East,Technology,Machines,Home Office,Amit Sharma,8,1471.56,0.0,294.31,28-03-2024,Low,Manager A,2024,3,Mar,1472.0,11,Ami,rma
+1013,2024-05-02,East,Office Supplies,Art,Corporate,Amit Sharma,7,1707.58,0.3,85.38,02-05-2024,Low,Manager A,2024,5,May,1708.0,11,Ami,rma
+1014,2024-06-10,East,Technology,Machines,Corporate,Anita Rao,5,1472.73,0.3,73.64,10-06-2024,Low,Manager A,2024,6,Jun,1473.0,9,Ani,Rao
+1015,2024-02-04,East,Technology,Phones,Home Office,Emily Davis,3,1533.53,0.1,230.03,04-02-2024,Low,Manager A,2024,2,Feb,1534.0,11,Emi,vis
+1016,2024-05-21,Central,Technology,Phones,Home Office,Rajesh Kumar,3,111.29,0.2,11.13,21-05-2024,Low,Manager C,2024,5,May,111.0,12,Raj,mar
+1017,2024-02-21,East,Office Supplies,Paper,Home Office,Rajesh Kumar,4,1888.56,0.2,188.86,21-02-2024,Low,Manager A,2024,2,Feb,1889.0,12,Raj,mar
+1018,2024-03-26,South,Office Supplies,Binders,Consumer,Emily Davis,9,255.71,0.3,12.79,26-03-2024,Low,Manager D,2024,3,Mar,256.0,11,Emi,vis
+1019,2024-01-28,South,Office Supplies,Binders,Home Office,Anita Rao,7,1797.38,0.2,179.74,28-01-2024,Low,Manager D,2024,1,Jan,1797.0,9,Ani,Rao
+1020,2024-05-08,East,Technology,Accessories,Consumer,Neha Verma,9,644.32,0.1,96.65,08-05-2024,Low,Manager A,2024,5,May,644.0,10,Neh,rma
+1021,2024-06-03,East,Office Supplies,Paper,Consumer,Rohan Das,8,1888.67,0.1,283.3,03-06-2024,Low,Manager A,2024,6,Jun,1889.0,9,Roh,Das
+1022,2024-06-08,South,Furniture,Chairs,Corporate,Amit Sharma,4,531.41,0.2,53.14,08-06-2024,Low,Manager D,2024,6,Jun,531.0,11,Ami,rma
+1023,2024-05-09,Central,Furniture,Chairs,Consumer,Anita Rao,1,570.22,0.1,85.53,09-05-2024,Low,Manager C,2024,5,May,570.0,9,Ani,Rao
+1024,2024-05-09,South,Office Supplies,Art,Consumer,Anita Rao,1,1286.99,0.1,193.05,09-05-2024,Low,Manager D,2024,5,May,1287.0,9,Ani,Rao
+1025,2024-05-09,East,Office Supplies,Binders,Home Office,Neha Verma,7,1535.16,0.2,153.52,09-05-2024,Low,Manager A,2024,5,May,1535.0,10,Neh,rma
+1026,2024-05-24,Central,Office Supplies,Paper,Corporate,Emily Davis,6,1094.76,0.3,54.74,24-05-2024,Low,Manager C,2024,5,May,1095.0,11,Emi,vis
+1027,2024-05-23,East,Furniture,Bookcases,Corporate,Anita Rao,3,1202.24,0.2,120.22,23-05-2024,Low,Manager A,2024,5,May,1202.0,9,Ani,Rao
+1028,2024-06-12,Central,Office Supplies,Art,Home Office,Rohan Das,4,1308.09,0.3,65.4,12-06-2024,Low,Manager C,2024,6,Jun,1308.0,9,Roh,Das
+1029,2024-06-09,South,Technology,Accessories,Consumer,Rohan Das,9,271.27,0.2,27.13,09-06-2024,Low,Manager D,2024,6,Jun,271.0,9,Roh,Das
+1030,2024-06-07,West,Office Supplies,Art,Home Office,Neha Verma,9,1057.44,0.0,211.49,07-06-2024,Low,Manager B,2024,6,Jun,1057.0,10,Neh,rma
+1031,2024-01-02,East,Office Supplies,Paper,Consumer,Anita Rao,7,711.11,0.2,71.11,02-01-2024,Low,Manager A,2024,1,Jan,711.0,9,Ani,Rao
+1032,2024-05-26,South,Technology,Accessories,Consumer,Anita Rao,4,214.07,0.3,10.7,26-05-2024,Low,Manager D,2024,5,May,214.0,9,Ani,Rao
+1033,2024-06-12,West,Office Supplies,Art,Corporate,Amit Sharma,3,1948.64,0.1,292.3,12-06-2024,Low,Manager B,2024,6,Jun,1949.0,11,Ami,rma
+1034,2024-05-07,West,Office Supplies,Binders,Corporate,Rohan Das,9,393.05,0.3,19.65,07-05-2024,Low,Manager B,2024,5,May,393.0,9,Roh,Das
+1035,2024-02-02,West,Furniture,Bookcases,Home Office,Amit Sharma,1,1107.95,0.2,110.8,02-02-2024,Low,Manager B,2024,2,Feb,1108.0,11,Ami,rma
+1036,2024-04-24,West,Technology,Accessories,Corporate,Emily Davis,6,1958.84,0.2,195.88,24-04-2024,Low,Manager B,2024,4,Apr,1959.0,11,Emi,vis
+1037,2024-06-30,South,Technology,Machines,Corporate,John Smith,1,1174.96,0.3,58.75,30-06-2024,Low,Manager D,2024,6,Jun,1175.0,10,Joh,ith
+1038,2024-03-01,South,Technology,Machines,Consumer,Anita Rao,1,1989.37,0.1,298.41,01-03-2024,Low,Manager D,2024,3,Mar,1989.0,9,Ani,Rao
+1039,2024-02-15,East,Office Supplies,Art,Consumer,John Smith,8,694.96,0.1,104.24,15-02-2024,Low,Manager A,2024,2,Feb,695.0,10,Joh,ith
+1040,2024-06-29,Central,Technology,Phones,Home Office,John Smith,5,422.28,0.0,84.46,29-06-2024,Low,Manager C,2024,6,Jun,422.0,10,Joh,ith
+1041,2024-03-07,South,Office Supplies,Paper,Corporate,Rajesh Kumar,6,1407.26,0.3,70.36,07-03-2024,Low,Manager D,2024,3,Mar,1407.0,12,Raj,mar
+1042,2024-06-22,South,Office Supplies,Art,Corporate,Rajesh Kumar,2,545.62,0.1,81.84,22-06-2024,Low,Manager D,2024,6,Jun,546.0,12,Raj,mar
+1043,2024-05-09,West,Furniture,Chairs,Consumer,Rohan Das,6,751.01,0.0,150.2,09-05-2024,Low,Manager B,2024,5,May,751.0,9,Roh,Das
+1044,2024-06-18,Central,Office Supplies,Art,Corporate,Amit Sharma,8,1830.82,0.1,274.62,18-06-2024,Low,Manager C,2024,6,Jun,1831.0,11,Ami,rma
+1045,2024-05-14,East,Furniture,Chairs,Corporate,Anita Rao,3,709.09,0.3,35.45,14-05-2024,Low,Manager A,2024,5,May,709.0,9,Ani,Rao
+1046,2024-04-07,West,Technology,Machines,Corporate,Rohan Das,9,352.33,0.1,52.85,07-04-2024,Low,Manager B,2024,4,Apr,352.0,9,Roh,Das
+1047,2024-05-04,West,Office Supplies,Binders,Corporate,Amit Sharma,4,125.73,0.2,12.57,04-05-2024,Low,Manager B,2024,5,May,126.0,11,Ami,rma
+1048,2024-02-23,Central,Furniture,Chairs,Consumer,Neha Verma,5,941.67,0.1,141.25,23-02-2024,Low,Manager C,2024,2,Feb,942.0,10,Neh,rma
+1049,2024-04-18,South,Office Supplies,Art,Home Office,Rajesh Kumar,8,1465.88,0.0,293.18,18-04-2024,Low,Manager D,2024,4,Apr,1466.0,12,Raj,mar
+1050,2024-04-23,South,Office Supplies,Binders,Home Office,Amit Sharma,8,578.12,0.3,28.91,23-04-2024,Low,Manager D,2024,4,Apr,578.0,11,Ami,rma
+1051,2024-02-27,Central,Office Supplies,Paper,Corporate,John Smith,7,885.21,0.3,44.26,27-02-2024,Low,Manager C,2024,2,Feb,885.0,10,Joh,ith
+1052,2024-05-08,West,Office Supplies,Paper,Home Office,Priya Singh,6,1443.46,0.3,72.17,08-05-2024,Low,Manager B,2024,5,May,1443.0,11,Pri,ngh
+1053,2024-04-26,East,Furniture,Bookcases,Home Office,John Smith,6,1473.58,0.2,147.36,26-04-2024,Low,Manager A,2024,4,Apr,1474.0,10,Joh,ith
+1054,2024-03-16,West,Technology,Phones,Corporate,Amit Sharma,5,233.61,0.1,35.04,16-03-2024,Low,Manager B,2024,3,Mar,234.0,11,Ami,rma
+1055,2024-05-23,West,Office Supplies,Paper,Home Office,Neha Verma,1,956.11,0.0,191.22,23-05-2024,Low,Manager B,2024,5,May,956.0,10,Neh,rma
+1056,2024-01-23,West,Office Supplies,Binders,Consumer,Neha Verma,2,558.74,0.1,83.81,23-01-2024,Low,Manager B,2024,1,Jan,559.0,10,Neh,rma
+1057,2024-05-26,West,Furniture,Chairs,Consumer,Neha Verma,8,1890.59,0.1,283.59,26-05-2024,Low,Manager B,2024,5,May,1891.0,10,Neh,rma
+1058,2024-05-07,South,Technology,Accessories,Home Office,Neha Verma,1,943.59,0.2,94.36,07-05-2024,Low,Manager D,2024,5,May,944.0,10,Neh,rma
+1059,2024-06-19,East,Technology,Phones,Consumer,Anita Rao,2,125.98,0.1,18.9,19-06-2024,Low,Manager A,2024,6,Jun,126.0,9,Ani,Rao
+1060,2024-02-04,Central,Furniture,Tables,Consumer,Priya Singh,2,558.35,0.2,55.84,04-02-2024,Low,Manager C,2024,2,Feb,558.0,11,Pri,ngh
+1061,2024-02-27,East,Office Supplies,Paper,Home Office,John Smith,8,1483.39,0.0,296.68,27-02-2024,Low,Manager A,2024,2,Feb,1483.0,10,Joh,ith
+1062,2024-06-12,West,Furniture,Chairs,Home Office,Amit Sharma,3,854.6,0.1,128.19,12-06-2024,Low,Manager B,2024,6,Jun,855.0,11,Ami,rma
+1063,2024-04-05,South,Technology,Accessories,Consumer,Neha Verma,1,1375.7,0.2,137.57,05-04-2024,Low,Manager D,2024,4,Apr,1376.0,10,Neh,rma
+1064,2024-04-08,East,Office Supplies,Paper,Consumer,Emily Davis,4,1661.59,0.1,249.24,08-04-2024,Low,Manager A,2024,4,Apr,1662.0,11,Emi,vis
+1065,2024-05-20,Central,Technology,Phones,Consumer,Amit Sharma,3,228.01,0.2,22.8,20-05-2024,Low,Manager C,2024,5,May,228.0,11,Ami,rma
+1066,2024-01-28,West,Technology,Machines,Corporate,Rajesh Kumar,5,228.82,0.3,11.44,28-01-2024,Low,Manager B,2024,1,Jan,229.0,12,Raj,mar
+1067,2024-01-25,South,Technology,Phones,Consumer,Rajesh Kumar,9,271.26,0.0,54.25,25-01-2024,Low,Manager D,2024,1,Jan,271.0,12,Raj,mar
+1068,2024-02-11,West,Technology,Accessories,Home Office,Priya Singh,5,1487.22,0.0,297.44,11-02-2024,Low,Manager B,2024,2,Feb,1487.0,11,Pri,ngh
+1069,2024-03-15,West,Technology,Phones,Corporate,Priya Singh,1,247.19,0.2,24.72,15-03-2024,Low,Manager B,2024,3,Mar,247.0,11,Pri,ngh
+1070,2024-06-22,East,Office Supplies,Paper,Corporate,Rohan Das,2,208.63,0.0,41.73,22-06-2024,Low,Manager A,2024,6,Jun,209.0,9,Roh,Das
+1071,2024-06-14,Central,Furniture,Chairs,Corporate,Neha Verma,1,1897.13,0.0,379.43,14-06-2024,Low,Manager C,2024,6,Jun,1897.0,10,Neh,rma
+1072,2024-02-14,South,Office Supplies,Art,Home Office,John Smith,6,1424.91,0.1,213.74,14-02-2024,Low,Manager D,2024,2,Feb,1425.0,10,Joh,ith
+1073,2024-03-30,Central,Technology,Accessories,Home Office,John Smith,2,963.89,0.1,144.58,30-03-2024,Low,Manager C,2024,3,Mar,964.0,10,Joh,ith
+1074,2024-05-27,South,Furniture,Bookcases,Consumer,Rajesh Kumar,1,1378.03,0.3,68.9,27-05-2024,Low,Manager D,2024,5,May,1378.0,12,Raj,mar
+1075,2024-04-22,East,Furniture,Tables,Consumer,Emily Davis,5,134.63,0.0,26.93,22-04-2024,Low,Manager A,2024,4,Apr,135.0,11,Emi,vis
+1076,2024-06-12,Central,Technology,Phones,Corporate,Rajesh Kumar,9,472.78,0.2,47.28,12-06-2024,Low,Manager C,2024,6,Jun,473.0,12,Raj,mar
+1077,2024-06-07,East,Furniture,Tables,Corporate,Rohan Das,7,138.62,0.3,6.93,07-06-2024,Low,Manager A,2024,6,Jun,139.0,9,Roh,Das
+1078,2024-03-14,South,Office Supplies,Paper,Corporate,Neha Verma,4,954.21,0.1,143.13,14-03-2024,Low,Manager D,2024,3,Mar,954.0,10,Neh,rma
+1079,2024-02-29,West,Furniture,Chairs,Home Office,Emily Davis,1,595.54,0.0,119.11,29-02-2024,Low,Manager B,2024,2,Feb,596.0,11,Emi,vis
+1080,2024-06-05,East,Office Supplies,Art,Consumer,Emily Davis,2,862.45,0.0,172.49,05-06-2024,Low,Manager A,2024,6,Jun,862.0,11,Emi,vis
+1081,2024-02-16,East,Office Supplies,Binders,Corporate,Priya Singh,5,101.42,0.0,20.28,16-02-2024,Low,Manager A,2024,2,Feb,101.0,11,Pri,ngh
+1082,2024-04-27,East,Office Supplies,Art,Consumer,Rohan Das,5,1511.68,0.0,302.34,27-04-2024,Low,Manager A,2024,4,Apr,1512.0,9,Roh,Das
+1083,2024-03-26,Central,Technology,Phones,Consumer,Amit Sharma,2,121.8,0.2,12.18,26-03-2024,Low,Manager C,2024,3,Mar,122.0,11,Ami,rma
+1084,2024-05-08,East,Technology,Accessories,Consumer,John Smith,5,1993.44,0.0,398.69,08-05-2024,Low,Manager A,2024,5,May,1993.0,10,Joh,ith
+1085,2024-01-23,East,Furniture,Chairs,Corporate,Priya Singh,3,532.33,0.1,79.85,23-01-2024,Low,Manager A,2024,1,Jan,532.0,11,Pri,ngh
+1086,2024-04-19,East,Technology,Phones,Consumer,Neha Verma,1,1359.82,0.3,67.99,19-04-2024,Low,Manager A,2024,4,Apr,1360.0,10,Neh,rma
+1087,2024-02-03,South,Technology,Machines,Corporate,Priya Singh,2,978.61,0.2,97.86,03-02-2024,Low,Manager D,2024,2,Feb,979.0,11,Pri,ngh
+1088,2024-05-02,West,Furniture,Tables,Consumer,Emily Davis,9,1200.41,0.2,120.04,02-05-2024,Low,Manager B,2024,5,May,1200.0,11,Emi,vis
+1089,2024-02-16,Central,Technology,Phones,Consumer,Emily Davis,2,1619.84,0.2,161.98,16-02-2024,Low,Manager C,2024,2,Feb,1620.0,11,Emi,vis
+1090,2024-06-14,South,Office Supplies,Binders,Corporate,Priya Singh,2,814.88,0.2,81.49,14-06-2024,Low,Manager D,2024,6,Jun,815.0,11,Pri,ngh
+1091,2024-06-27,Central,Office Supplies,Paper,Corporate,Amit Sharma,8,1825.42,0.1,273.81,27-06-2024,Low,Manager C,2024,6,Jun,1825.0,11,Ami,rma
+1092,2024-04-15,Central,Furniture,Chairs,Consumer,Neha Verma,8,1692.08,0.0,338.42,15-04-2024,Low,Manager C,2024,4,Apr,1692.0,10,Neh,rma
+1093,2024-03-24,South,Furniture,Tables,Corporate,John Smith,2,691.07,0.2,69.11,24-03-2024,Low,Manager D,2024,3,Mar,691.0,10,Joh,ith
+1094,2024-02-12,South,Technology,Machines,Home Office,Amit Sharma,7,299.69,0.2,29.97,12-02-2024,Low,Manager D,2024,2,Feb,300.0,11,Ami,rma
+1095,2024-04-27,South,Furniture,Bookcases,Home Office,Rohan Das,2,1223.77,0.2,122.38,27-04-2024,Low,Manager D,2024,4,Apr,1224.0,9,Roh,Das
+1096,2024-05-26,East,Furniture,Tables,Corporate,John Smith,6,222.97,0.0,44.59,26-05-2024,Low,Manager A,2024,5,May,223.0,10,Joh,ith
+1097,2024-05-12,East,Office Supplies,Binders,Corporate,Amit Sharma,9,229.97,0.2,23.0,12-05-2024,Low,Manager A,2024,5,May,230.0,11,Ami,rma
+1098,2024-04-30,West,Technology,Accessories,Home Office,Rajesh Kumar,1,589.91,0.0,117.98,30-04-2024,Low,Manager B,2024,4,Apr,590.0,12,Raj,mar
+1099,2024-01-08,East,Technology,Phones,Home Office,Rajesh Kumar,8,994.82,0.1,149.22,08-01-2024,Low,Manager A,2024,1,Jan,995.0,12,Raj,mar
+1100,2024-01-28,Central,Office Supplies,Binders,Consumer,Priya Singh,8,309.58,0.2,30.96,28-01-2024,Low,Manager C,2024,1,Jan,310.0,11,Pri,ngh
+1101,2024-04-20,Central,Office Supplies,Art,Home Office,Neha Verma,2,922.45,0.2,92.24,20-04-2024,Low,Manager C,2024,4,Apr,922.0,10,Neh,rma
+1102,2024-04-24,Central,Furniture,Bookcases,Consumer,Neha Verma,7,678.05,0.2,67.8,24-04-2024,Low,Manager C,2024,4,Apr,678.0,10,Neh,rma
+1103,2024-03-26,West,Office Supplies,Paper,Consumer,John Smith,4,974.24,0.1,146.14,26-03-2024,Low,Manager B,2024,3,Mar,974.0,10,Joh,ith
+1104,2024-03-07,East,Furniture,Tables,Home Office,Neha Verma,6,1194.34,0.3,59.72,07-03-2024,Low,Manager A,2024,3,Mar,1194.0,10,Neh,rma
+1105,2024-06-16,East,Technology,Accessories,Consumer,John Smith,6,1804.31,0.3,90.22,16-06-2024,Low,Manager A,2024,6,Jun,1804.0,10,Joh,ith
+1106,2024-02-28,East,Office Supplies,Paper,Consumer,Amit Sharma,5,248.48,0.1,37.27,28-02-2024,Low,Manager A,2024,2,Feb,248.0,11,Ami,rma
+1107,2024-03-10,Central,Office Supplies,Art,Corporate,Emily Davis,8,1798.69,0.2,179.87,10-03-2024,Low,Manager C,2024,3,Mar,1799.0,11,Emi,vis
+1108,2024-05-10,Central,Technology,Phones,Home Office,Emily Davis,2,1173.2,0.2,117.32,10-05-2024,Low,Manager C,2024,5,May,1173.0,11,Emi,vis
+1109,2024-01-04,Central,Office Supplies,Binders,Consumer,Emily Davis,8,1459.65,0.1,218.95,04-01-2024,Low,Manager C,2024,1,Jan,1460.0,11,Emi,vis
+1110,2024-03-19,Central,Office Supplies,Art,Consumer,Neha Verma,5,414.74,0.1,62.21,19-03-2024,Low,Manager C,2024,3,Mar,415.0,10,Neh,rma
+1111,2024-03-08,Central,Furniture,Chairs,Home Office,Amit Sharma,6,1183.41,0.2,118.34,08-03-2024,Low,Manager C,2024,3,Mar,1183.0,11,Ami,rma
+1112,2024-04-09,East,Technology,Machines,Consumer,Emily Davis,2,935.82,0.0,187.16,09-04-2024,Low,Manager A,2024,4,Apr,936.0,11,Emi,vis
+1113,2024-05-30,West,Office Supplies,Paper,Corporate,Neha Verma,1,320.71,0.0,64.14,30-05-2024,Low,Manager B,2024,5,May,321.0,10,Neh,rma
+1114,2024-01-17,East,Technology,Machines,Corporate,Rajesh Kumar,3,730.29,0.0,146.06,17-01-2024,Low,Manager A,2024,1,Jan,730.0,12,Raj,mar
+1115,2024-03-09,West,Office Supplies,Binders,Consumer,Anita Rao,9,449.75,0.2,44.98,09-03-2024,Low,Manager B,2024,3,Mar,450.0,9,Ani,Rao
+1116,2024-02-04,East,Office Supplies,Paper,Home Office,Amit Sharma,5,443.17,0.1,66.48,04-02-2024,Low,Manager A,2024,2,Feb,443.0,11,Ami,rma
+1117,2024-02-04,East,Furniture,Chairs,Home Office,Rohan Das,4,666.58,0.1,99.99,04-02-2024,Low,Manager A,2024,2,Feb,667.0,9,Roh,Das
+1118,2024-03-29,West,Technology,Accessories,Home Office,John Smith,6,1102.57,0.2,110.26,29-03-2024,Low,Manager B,2024,3,Mar,1103.0,10,Joh,ith
+1119,2024-05-22,East,Furniture,Chairs,Consumer,Rajesh Kumar,7,1087.12,0.0,217.42,22-05-2024,Low,Manager A,2024,5,May,1087.0,12,Raj,mar
+1120,2024-04-13,South,Technology,Machines,Home Office,Emily Davis,6,698.99,0.2,69.9,13-04-2024,Low,Manager D,2024,4,Apr,699.0,11,Emi,vis
+1121,2024-02-11,South,Technology,Machines,Consumer,Amit Sharma,4,1495.85,0.2,149.58,11-02-2024,Low,Manager D,2024,2,Feb,1496.0,11,Ami,rma
+1122,2024-06-12,East,Office Supplies,Paper,Consumer,John Smith,5,1568.22,0.0,313.64,12-06-2024,Low,Manager A,2024,6,Jun,1568.0,10,Joh,ith
+1123,2024-03-26,West,Office Supplies,Paper,Home Office,Priya Singh,1,250.69,0.0,50.14,26-03-2024,Low,Manager B,2024,3,Mar,251.0,11,Pri,ngh
+1124,2024-06-07,Central,Furniture,Bookcases,Consumer,Anita Rao,5,998.4,0.3,49.92,07-06-2024,Low,Manager C,2024,6,Jun,998.0,9,Ani,Rao
+1125,2024-03-16,East,Office Supplies,Art,Home Office,Rohan Das,3,1152.74,0.1,172.91,16-03-2024,Low,Manager A,2024,3,Mar,1153.0,9,Roh,Das
+1126,2024-02-12,Central,Furniture,Bookcases,Corporate,Priya Singh,8,1187.61,0.3,59.38,12-02-2024,Low,Manager C,2024,2,Feb,1188.0,11,Pri,ngh
+1127,2024-01-23,Central,Office Supplies,Binders,Home Office,Neha Verma,8,1036.48,0.0,207.3,23-01-2024,Low,Manager C,2024,1,Jan,1036.0,10,Neh,rma
+1128,2024-04-20,South,Technology,Phones,Consumer,Anita Rao,1,1173.76,0.1,176.06,20-04-2024,Low,Manager D,2024,4,Apr,1174.0,9,Ani,Rao
+1129,2024-05-16,West,Technology,Phones,Corporate,Anita Rao,9,1854.86,0.2,185.49,16-05-2024,Low,Manager B,2024,5,May,1855.0,9,Ani,Rao
+1130,2024-01-01,West,Furniture,Chairs,Corporate,Emily Davis,4,293.09,0.0,58.62,01-01-2024,Low,Manager B,2024,1,Jan,293.0,11,Emi,vis
+1131,2024-01-01,Central,Office Supplies,Art,Home Office,Anita Rao,5,789.65,0.0,157.93,01-01-2024,Low,Manager C,2024,1,Jan,790.0,9,Ani,Rao
+1132,2024-05-16,West,Furniture,Chairs,Corporate,Amit Sharma,3,826.43,0.0,165.29,16-05-2024,Low,Manager B,2024,5,May,826.0,11,Ami,rma
+1133,2024-03-30,Central,Office Supplies,Binders,Home Office,Priya Singh,2,1840.99,0.3,92.05,30-03-2024,Low,Manager C,2024,3,Mar,1841.0,11,Pri,ngh
+1134,2024-06-19,Central,Technology,Machines,Corporate,Anita Rao,9,1021.82,0.1,153.27,19-06-2024,Low,Manager C,2024,6,Jun,1022.0,9,Ani,Rao
+1135,2024-03-28,East,Furniture,Chairs,Home Office,Rohan Das,6,479.19,0.1,71.88,28-03-2024,Low,Manager A,2024,3,Mar,479.0,9,Roh,Das
+1136,2024-02-18,Central,Furniture,Chairs,Consumer,Neha Verma,6,1728.23,0.2,172.82,18-02-2024,Low,Manager C,2024,2,Feb,1728.0,10,Neh,rma
+1137,2024-04-13,East,Technology,Phones,Consumer,Emily Davis,7,882.24,0.3,44.11,13-04-2024,Low,Manager A,2024,4,Apr,882.0,11,Emi,vis
+1138,2024-03-02,South,Office Supplies,Paper,Consumer,John Smith,8,1195.53,0.0,239.11,02-03-2024,Low,Manager D,2024,3,Mar,1196.0,10,Joh,ith
+1139,2024-03-18,Central,Technology,Accessories,Corporate,Emily Davis,1,831.49,0.1,124.72,18-03-2024,Low,Manager C,2024,3,Mar,831.0,11,Emi,vis
+1140,2024-06-27,Central,Furniture,Chairs,Home Office,Rajesh Kumar,3,777.95,0.1,116.69,27-06-2024,Low,Manager C,2024,6,Jun,778.0,12,Raj,mar
+1141,2024-04-19,West,Furniture,Bookcases,Home Office,Neha Verma,2,1740.64,0.3,87.03,19-04-2024,Low,Manager B,2024,4,Apr,1741.0,10,Neh,rma
+1142,2024-03-05,East,Technology,Machines,Home Office,Rohan Das,8,253.01,0.2,25.3,05-03-2024,Low,Manager A,2024,3,Mar,253.0,9,Roh,Das
+1143,2024-03-07,Central,Furniture,Bookcases,Corporate,Rohan Das,8,1458.42,0.3,72.92,07-03-2024,Low,Manager C,2024,3,Mar,1458.0,9,Roh,Das
+1144,2024-02-15,Central,Furniture,Tables,Consumer,Emily Davis,7,1797.85,0.2,179.78,15-02-2024,Low,Manager C,2024,2,Feb,1798.0,11,Emi,vis
+1145,2024-03-14,Central,Furniture,Bookcases,Consumer,Rohan Das,3,1186.93,0.3,59.35,14-03-2024,Low,Manager C,2024,3,Mar,1187.0,9,Roh,Das
+1146,2024-03-22,West,Furniture,Bookcases,Consumer,Neha Verma,2,757.97,0.2,75.8,22-03-2024,Low,Manager B,2024,3,Mar,758.0,10,Neh,rma
+1147,2024-05-19,South,Furniture,Chairs,Corporate,Anita Rao,9,900.45,0.3,45.02,19-05-2024,Low,Manager D,2024,5,May,900.0,9,Ani,Rao
+1148,2024-04-08,South,Office Supplies,Binders,Consumer,Priya Singh,8,1971.47,0.2,197.15,08-04-2024,Low,Manager D,2024,4,Apr,1971.0,11,Pri,ngh
+1149,2024-05-07,South,Furniture,Tables,Home Office,Amit Sharma,9,1106.19,0.0,221.24,07-05-2024,Low,Manager D,2024,5,May,1106.0,11,Ami,rma
+1150,2024-01-25,Central,Furniture,Tables,Corporate,Rohan Das,4,307.94,0.0,61.59,25-01-2024,Low,Manager C,2024,1,Jan,308.0,9,Roh,Das
